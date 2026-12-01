@@ -11,5 +11,5 @@ PyJWT==2.15.1
 cryptography>=50.0.2
 Flask-Limiter==4.1.1
 limits==5.8.0
-redis==8.1.0
+redis==8.2.0
 gunicorn==23.0.0
