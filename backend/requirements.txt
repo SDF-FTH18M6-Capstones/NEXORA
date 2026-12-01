@@ -4,5 +4,5 @@ pytest==9.0.3
 pytest-timeout==2.4.0
 pytest-cov==7.1.0
 ruff==0.17.6
-fakeredis[lua]==2.40.0
+fakeredis[lua]==2.41.0
 PyYAML==6.0.4
